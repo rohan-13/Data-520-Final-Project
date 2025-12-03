@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\caption{Performance comparison of consent enforcement mechanisms in RAG systems}
+\label{tab:consent_mechanisms}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Mechanism & nDCG@10 & nDCG_std & Recall@10 & Privacy_Violation_Rate & Consent_Accuracy & Avg_Latency_ms & Avg_Results_Returned \\
+\midrule
+Baseline (No Filtering) & 0.8800 & 0.3250 & 0.0223 & 0.3200 & 0.6800 & 1.0062 & 10.0000 \\
+Pre-Filter (Open Only) & 0.8800 & 0.3250 & 0.0242 & 0.0000 & 1.0000 & 0.8276 & 10.0000 \\
+Post-Filter (Top-20→Filter→Top-10) & 0.7400 & 0.4386 & 0.0224 & 0.0000 & 1.0000 & 0.7951 & 9.8400 \\
+Consent-Aware Embeddings & 0.8800 & 0.3250 & 0.0238 & 0.0400 & 0.9600 & 1.7008 & 10.0000 \\
+Hybrid Adaptive & 0.8800 & 0.3250 & 0.0242 & 0.0000 & 1.0000 & 1.0946 & 10.0000 \\
+\bottomrule
+\end{tabular}
+\end{table}

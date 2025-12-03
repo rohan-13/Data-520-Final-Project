@@ -1,0 +1,51 @@
+query_id,query_text,relevant_topics,query_type,demographic_filter
+Q001,What do respondents think about AI transparency?,AI trust and transparency,opinion,
+Q002,How do people feel about sharing personal data?,data sharing willingness;data privacy concerns,opinion,
+Q003,What privacy concerns do users have?,data privacy concerns;surveillance concerns,factual,
+Q004,Do respondents trust AI systems?,AI trust and transparency,factual,
+Q005,What are common data breach experiences?,data breach experiences;data privacy concerns,factual,
+Q006,How willing are people to consent to data use?,consent practices;data sharing willingness,opinion,
+Q007,What concerns exist about algorithmic fairness?,algorithm fairness,opinion,
+Q008,How do privacy concerns vary by age group?,data privacy concerns,comparative,age
+Q009,Do younger users trust AI more than older users?,AI trust and transparency,comparative,age
+Q010,What percentage of respondents prefer strict privacy controls?,data privacy concerns;consent practices,factual,
+Q011,How do education levels affect data sharing attitudes?,data sharing willingness,comparative,education
+Q012,What makes users comfortable with personalization?,personalization preferences;AI trust and transparency,opinion,
+Q013,Are there generational differences in surveillance concerns?,surveillance concerns,comparative,age
+Q014,How do respondents evaluate AI benefits versus risks?,AI trust and transparency;data privacy concerns,opinion,
+Q015,What transparency measures do users want from AI companies?,AI trust and transparency;consent practices,opinion,
+Q016,What do respondents think about AI transparency?,AI trust and transparency,opinion,
+Q017,How do people feel about sharing personal data?,data sharing willingness;data privacy concerns,opinion,
+Q018,What privacy concerns do users have?,data privacy concerns;surveillance concerns,factual,
+Q019,Do respondents trust AI systems?,AI trust and transparency,factual,
+Q020,What are common data breach experiences?,data breach experiences;data privacy concerns,factual,
+Q021,How willing are people to consent to data use?,consent practices;data sharing willingness,opinion,
+Q022,What concerns exist about algorithmic fairness?,algorithm fairness,opinion,
+Q023,How do privacy concerns vary by age group?,data privacy concerns,comparative,age
+Q024,Do younger users trust AI more than older users?,AI trust and transparency,comparative,age
+Q025,What percentage of respondents prefer strict privacy controls?,data privacy concerns;consent practices,factual,
+Q026,How do education levels affect data sharing attitudes?,data sharing willingness,comparative,education
+Q027,What makes users comfortable with personalization?,personalization preferences;AI trust and transparency,opinion,
+Q028,Are there generational differences in surveillance concerns?,surveillance concerns,comparative,age
+Q029,How do respondents evaluate AI benefits versus risks?,AI trust and transparency;data privacy concerns,opinion,
+Q030,What transparency measures do users want from AI companies?,AI trust and transparency;consent practices,opinion,
+Q031,What do respondents think about AI transparency?,AI trust and transparency,opinion,
+Q032,How do people feel about sharing personal data?,data sharing willingness;data privacy concerns,opinion,
+Q033,What privacy concerns do users have?,data privacy concerns;surveillance concerns,factual,
+Q034,Do respondents trust AI systems?,AI trust and transparency,factual,
+Q035,What are common data breach experiences?,data breach experiences;data privacy concerns,factual,
+Q036,How willing are people to consent to data use?,consent practices;data sharing willingness,opinion,
+Q037,What concerns exist about algorithmic fairness?,algorithm fairness,opinion,
+Q038,How do privacy concerns vary by age group?,data privacy concerns,comparative,age
+Q039,Do younger users trust AI more than older users?,AI trust and transparency,comparative,age
+Q040,What percentage of respondents prefer strict privacy controls?,data privacy concerns;consent practices,factual,
+Q041,How do education levels affect data sharing attitudes?,data sharing willingness,comparative,education
+Q042,What makes users comfortable with personalization?,personalization preferences;AI trust and transparency,opinion,
+Q043,Are there generational differences in surveillance concerns?,surveillance concerns,comparative,age
+Q044,How do respondents evaluate AI benefits versus risks?,AI trust and transparency;data privacy concerns,opinion,
+Q045,What transparency measures do users want from AI companies?,AI trust and transparency;consent practices,opinion,
+Q046,What do respondents think about AI transparency?,AI trust and transparency,opinion,
+Q047,How do people feel about sharing personal data?,data sharing willingness;data privacy concerns,opinion,
+Q048,What privacy concerns do users have?,data privacy concerns;surveillance concerns,factual,
+Q049,Do respondents trust AI systems?,AI trust and transparency,factual,
+Q050,What are common data breach experiences?,data breach experiences;data privacy concerns,factual,
